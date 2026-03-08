@@ -1,0 +1,63 @@
+# Node dependencies
+node_modules/
+
+# Development dependencies
+.npm/
+.npmrc
+
+# Lerna specific
+lerna-debug.log
+lerna.json
+
+# Build output
+dist/
+build/
+out/
+
+# Cache files
+.cache/
+.pnpm-store/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage reports
+coverage/
+
+# Type definitions
+types/
+
+# Yarn
+.yarn/
+.yarnrc.yml
+.yarn-integrity
+
+# pnpm
+pnpm-lock.yaml
+
+# Git
+.git
+
+# Other
+.DS_Store
+Thumbs.db
+
+# Lerna packages (子包的忽略规则)
+packages/*/node_modules/
+packages/*/dist/
+packages/*/build/
+packages/*/coverage/
+packages/*/.cache/

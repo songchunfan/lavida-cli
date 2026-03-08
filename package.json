@@ -1,0 +1,11 @@
+{
+  "name": "lavida-cli",
+  "description": "5个精品脚手架 cli,command,commit,init,install,lint",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "lerna": "^5.1.6"
+  }
+}
